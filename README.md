@@ -3,7 +3,6 @@
 ```text
 User: Semaphore / transmissiontower
 Role: Low-level Developer / Reverse Engineer
-Status: Burning out
 ```
 
 ### semaphore@github ~ $ cat skills.json
@@ -21,7 +20,7 @@ Status: Burning out
   ██║  ███╗██║   ██║     ● Uptime: 3 years
   ██║   ██║██║   ██║     ○ 
   ╚██████╔╝██║   ██║     
-   ╚═════╝ ╚═╝   ╚═╝     Nothing ever happens
+   ╚═════╝ ╚═╝   ╚═╝     
 ```
 
 ### semaphore@github ~ \$ hexdump -C contacts.bin
